@@ -1,0 +1,23 @@
+:root{--ink:#152238;--bg:#f3f5f9;--card:#fff;--blue:#1d4ed8;--green:#15803d;--line:#dbe1ea;--mark:#f5b301}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.65 system-ui,"Noto Sans Devanagari",sans-serif;background:var(--bg);color:var(--ink)}
+header{background:var(--ink);padding:12px 16px;display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;border-bottom:4px solid var(--mark)}
+header a{color:#fff;text-decoration:none}.brand{font-weight:700}
+nav{display:flex;gap:14px;flex-wrap:wrap}
+main{max-width:860px;margin:auto;padding:16px}
+a{color:var(--blue)}h1{font-size:1.5rem;line-height:1.3}h2{font-size:1.15rem;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:12px 0}
+a.card{display:block;color:inherit;text-decoration:none}a.card:hover{border-color:var(--blue)}
+.bar{height:10px;background:var(--line);border-radius:9px;overflow:hidden}.bar i{display:block;height:100%;background:var(--green)}
+button,.btn{font:inherit;background:var(--blue);color:#fff;border:0;border-radius:8px;padding:9px 16px;cursor:pointer;margin:4px 4px 4px 0;display:inline-block;text-decoration:none}
+button.alt{background:#51607a}
+input,textarea,select{font:inherit;width:100%;padding:9px;border:1px solid var(--line);border-radius:8px;margin:4px 0 10px}
+input[type=radio],input[type=checkbox]{width:auto;margin-right:8px}
+label.opt{display:block;padding:4px 0}
+ol.steps{padding:0;list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s}ol.steps li:before{content:"Step " counter(s);font-weight:700;color:var(--blue);display:block}
+img{max-width:100%;border-radius:8px;border:1px solid var(--line)}
+kbd{border:1px solid #9aa6b8;border-bottom-width:3px;border-radius:5px;padding:0 6px;background:#fff;font:600 .9em ui-monospace,monospace}
+.ok{color:var(--green);font-weight:700}.bad{color:#b91c1c;font-weight:700}
+.cert{background:#fff;border:10px double var(--ink);text-align:center;padding:40px 20px}
+@media print{header,.noprint{display:none}body{background:#fff}}
