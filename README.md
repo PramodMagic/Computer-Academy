@@ -1,34 +1,39 @@
 # Computer Learning Academy
 
-बिना AI, बिना API key, बिना database। सिर्फ HTML, CSS, JavaScript।
+Hindi-first, step-by-step interactive computer training app. Built with Next.js 14 and ready for GitHub + Vercel.
 
-## अपने कंप्यूटर पर चलाना
-1. ZIP file पर Right click → **Extract All**।
-2. खुले folder में **index.html** पर double click।
+## Features
+- Beginner-to-advanced learning path
+- Step-by-step lessons with visual screen illustrations
+- Practical tasks and multiple-choice quizzes
+- Progress saved in the learner's browser using localStorage
+- Responsive desktop and mobile layout
+- No database or API key required for this starter version
 
-## GitHub पर डालना
-1. github.com खोलें, **Sign up** या **Sign in** करें।
-2. ऊपर दाईं ओर **+** → **New repository**।
-3. Name: `computer-academy` → **Create repository**।
-4. **uploading an existing file** वाले link पर क्लिक करें।
-5. folder के **अंदर की सारी files** (folder नहीं) खींचकर छोड़ें।
-6. नीचे **Commit changes** दबाएँ।
+## Run locally
+1. Install Node.js 18.17 or newer.
+2. Extract this project.
+3. Open the project folder in VS Code.
+4. Run `npm install`
+5. Run `npm run dev`
+6. Open http://localhost:3000
 
-## Vercel पर चलाना
-1. vercel.com → **Sign up** → **Continue with GitHub**।
-2. **Add New** → **Project**।
-3. `computer-academy` के सामने **Import**।
-4. Framework Preset: **Other**। बाकी कुछ न बदलें।
-5. **Deploy** दबाएँ। थोड़ी देर में आपका link मिल जाएगा।
+## Deploy to Vercel
+1. Create a GitHub repository.
+2. Upload all project files (keep `package.json` and `app` folder at repository root).
+3. Sign in to Vercel using GitHub.
+4. Choose **Add New → Project**, import this repository.
+5. Framework should be detected as Next.js. Keep default build settings.
+6. Click **Deploy**.
 
-## नया lesson या photo सबके लिए जोड़ना
-1. Website पर **Admin** खोलें, lesson बनाएँ या चुनें, **Save** करें।
-2. **content.js Download** दबाएँ।
-3. GitHub repository में **Add file → Upload files** से नई content.js डालें और **Commit changes** करें।
-4. Vercel अपने आप website update करेगा।
+## Important notes
+- Learner progress is currently stored in the same browser/device. It will not automatically sync between devices.
+- The illustrations are built-in schematic training visuals, not screenshots of every Windows version. UI labels can differ slightly between Windows 10/11 and Office versions.
+- To make it a full commercial academy, next upgrades should include login, cloud database, admin lesson editor, real annotated screenshots for each lesson, certificates, and course management.
 
-## ध्यान दें
-- Admin Panel पर password नहीं है। कोई भी खोल सकता है, पर उसके बदलाव सिर्फ उसके browser में रहते हैं। website तभी बदलती है जब GitHub पर file बदली जाए।
-- Progress, Notes और Certificate हर विद्यार्थी के अपने browser में Save होते हैं। browser data मिटाने पर ये मिट जाएँगे।
-- Certificate अभ्यास के लिए है, यह कोई सरकारी मान्यता वाला प्रमाणपत्र नहीं है।
-- Photos पहले से नहीं हैं। Admin Panel से अपने screenshots जोड़ें (Screenshot: Win+Shift+S)। बहुत ज़्यादा photos से browser storage भर सकता है, इसलिए थोड़ी-थोड़ी जोड़ें।
+## Suggested next development phase
+- Supabase authentication + database for cross-device progress
+- Admin panel to add lessons, photos, arrows and hotspots without editing code
+- Upload real screenshots for each instruction
+- Hindi voice narration and accessibility controls
+- Certificates and student reports
